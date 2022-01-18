@@ -1,5 +1,4 @@
-[![Build Status](https://travis-ci.org/kusumotolab/jcasl2-jcomet2.svg?branch=master)](https://travis-ci.org/kusumotolab/jcasl2-jcomet2)
-
+[![Gradle test](https://github.com/kusumotolab/jcasl2-jcomet2/actions/workflows/test.yml/badge.svg)](https://github.com/kusumotolab/jcasl2-jcomet2/actions/workflows/test.yml)
 # JCasl2 & JComet2
 
 [CASLIIアセンブラ & シミュレータ PyCASL2 & PyCOMET2](http://www.image.med.osaka-u.ac.jp/member/nakamoto/pycasl2/)
